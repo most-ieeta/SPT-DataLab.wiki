@@ -23,6 +23,7 @@ usage example for interpolation:
 * **Metrics**:
 Given 2 geometries in wkt form and a similarity metric, calculates the similarity of the 2 geometries.
 _Arguments_ must be passed in the form -m <geo1> <geo2> <metric> <file to save (optional)>
+
         similarity metrics:
         0 - Jaccard Index
         1 - Hausdorff distance
