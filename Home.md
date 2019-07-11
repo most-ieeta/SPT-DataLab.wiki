@@ -10,10 +10,14 @@ SPT-DataLab can be executed without the UI, using a command line interface to pe
 * **Interpolation**
 allows interpolation of 2 geometries at an instant between 0 and 1 using an interpolation method.
 _Arguments_: -i <p> <q> <instant> <interpolation method> <file to save (optional)>
-        interpolation methods:
-        0 - JDuarte
-        1 - Mckenney
-        2 - Gutting~
+        
+interpolation methods:
+        
+0 - JDuarte
+        
+1 - Mckenney
+        
+2 - Gutting
 
 
 usage example for interpolation:
@@ -24,9 +28,11 @@ usage example for interpolation:
 Given 2 geometries in wkt form and a similarity metric, calculates the similarity of the 2 geometries.
 _Arguments_ must be passed in the form -m <geo1> <geo2> <metric> <file to save (optional)>
 
-        similarity metrics:
-        0 - Jaccard Index
-        1 - Hausdorff distance
+similarity metrics:
+    
+0 - Jaccard Index
+        
+1 - Hausdorff distance
         
 usage example for similarity metric:
 
