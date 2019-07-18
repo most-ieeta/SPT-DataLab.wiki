@@ -15,7 +15,7 @@ To use all interpolation libraries (SPTMesh, PySpationTemporal, Secondo), it is 
 
 ### SPTMesh
 SPTMesh interpolation library requires a 32 bit JDK to be executed within the SPT-DataLab app. To do this:
- - If running the project using the jar inside tha target folder in the app module, use <path to jdk or jre>\bin\java.exe -jar SPTDataLab.jar
+ - If running the project using the jar inside tha target folder in the app module, use <path to jdk or jre>\bin\java.exe -jar SPTDataLab.jar. Additionally, the jar must be called from inside SPTDataLab_libraries folder (located in target)
  -  if using NetBeans, right click on the app project -> properties -> compile -> on java platform dropdown, select the path to a JDK 32 bit
 
 ### PySpatioTemporalGeom
