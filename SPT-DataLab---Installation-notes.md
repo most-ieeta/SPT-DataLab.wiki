@@ -1,30 +1,29 @@
 **This page contains instructions on how to install SPT-DataLab and will be updated as new libraries are necessary or the project structure changes.**
 
+## SPT-DataLab running instructions
+This application can only be executed on windows operative system (windows 10 recomended) and java 8 (32bit) and maven (3.5 or higher) must be installed
+
 - **IMPORTANT**! The Maven project SPT_DataLab contains various modules, including the app module, wich contains the ui and interpolation methods to run via command line. It must be compiled with:
 mvn clean:clean resources:resources compiler:compile jar:jar install:install -DskipTest:true
 
-After building the project, if there are still errors (such app module not finding a dependency) try the following:
+After building the project, if there are still errors (such as app module not finding a dependency) try the following:
 * io module has a subproject called io-common. Directly clean and build this module, and clean and build io module, then app module
-* directly clean and build app module
+* directly clean and build app module (to correctly generate all jars in the target folder)
 
-Poderá depois também ser necessário fazer clean and build do moulo da app (para gerar todos os jars corretamente)
-TODO -> (Rever pom do parent de modo a que estas correçoes nao sejam necessárias de se fazer manualmente)
+## Interpolation Library installation and configurations
+To use all interpolation libraries (SPTMesh, PySpationTemporal, Secondo), it is necessary to install some tools or configurations.
 
-- o projeto precisa de ser executado num JDK de 32 bits e com os DLL's na pasta bin dentro do diretorio do JDK usado
-- Os dll's da libraria em C++ sao colocados em C:\Program Files (x86)\Java\jdk1.8.0_144\bin (ou outro jdk de 32 bits)
--------------------------------Isto é um relatório ordenado do trabalho feito, os pontos em baixo indicam o que foi feito
-mais recentemente ---------------------------------------------------------------
+### SPTMesh
+SPTMesh interpolation library requires a 32 bit JDK to be executed within the SPT-DataLab app. To do this:
+ - If running the project using the jar inside tha target folder in the app module, use <path to jdk or jre>\bin\java.exe -jar SPTDataLab.jar
+ -  if using NetBeans, right click on the app project -> properties -> compile -> on java platform dropdown, select the path to a JDK 32 bit
 
--> Ao executar projeto pelo .jar dentro da pasta target no modulo App: colocar todos os dll's na pasta target.
-Para ficar mais organizado, pode-se criar uma pasta com todos os dll's de modo a ficar mais organizado, mas deve-se
-entrar na linha de comandos para chamar o .jar.
+### PySpatioTemporalGeom
+Python 2.7 and pip must be installed: https://www.python.org/downloads/release/python-2716/
+pyspatiotemporalgeom library must be installed using pip install pyspatiotemporalgeom (official documentation: https://pypi.org/project/pyspatiotemporalgeom/)
+However, using this method to install the library may not install the most recent version (at least, at the time of writting this document), and a manual installation must be performed. To do so, download the library (https://bitbucket.org/marmcke/pyspatiotemporalgeom/downloads/) and locate the python 2 folder on your system. Place the downloaded library inside the Lib\site-packages folder on python 2.
+Finally, geomet library must also be installed using pip install geomet
 
----->Instalar livraria McKenney
-necessário primeiro instalar python 2.7 e pip: https://www.python.org/downloads/release/python-2716/
-Documentaçao para instalar:
-https://pypi.org/project/pyspatiotemporalgeom/
-Download:
-https://bitbucket.org/marmcke/pyspatiotemporalgeom/downloads/
-Necessário instalar versão mais recente da livraria mckeney, poderá nao funcionar com pip. Solução:
-Download da biblioteca mais recente e colocar dentro do diretório de instalação do python em: Lib\site-packages
-pip install geomet (livraria que facilita a conversão do output do McKenney para wkt)
+### Secondo
+The secondo database is made available using a VM located in University of Aveiro. In order to connect to this VM and use the secondo library, a University's VPN must be configured, or the user must be inside the University's campus.
+To configure a VPN to University of Aveiro in windows 10, please follow this tutorial: https://www.ua.pt/stic/vpn_windows_10
