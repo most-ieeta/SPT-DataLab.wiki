@@ -13,11 +13,11 @@ _Arguments_: -i <p> <q> <instant> <interpolation method> <file to save (optional
         
 interpolation methods:
         
-0 - JDuarte
+0 - SPTMesh
         
-1 - Mckenney
+1 - PySpatioTemporalGeom
         
-2 - Gutting
+2 - Secondo
 
 
 usage example for interpolation:
