@@ -13,11 +13,16 @@ Files with pixel coordinates must have the same number of coordinates and have a
 `POLYGON((1052 987, 1090 1037, 1100 1064, 1096 1095, 1052 987))`
 `POLYGON((1055 999, 1073 1015, 1104 1074, 1101 1106, 1055 999))`
 * For _.corr_ files, the format must be, for each line, x and y for source, and corresponding x and y for target, all separated by a space. Example of a valid _.corr_ file:
-1052 987 1055 999 
-1090 1037 1073 1015 
-1100 1064 1104 1074 
-1034 941 1001 875 
-1052 987 1055 999 
+
+`1052 987 1055 999 `
+
+`1090 1037 1073 1015 `
+
+`1100 1064 1104 1074 `
+
+`1034 941 1001 875 `
+
+`1052 987 1055 999 `
 
 ## Starting the Application in UI mode
 After executing the application in ui mode (see the installation page for details), if it is the first time being used, you will be prompted do select a folder with images (in jpg, bmp, png, etc...) and then another window to select a folder with files with the coordinates of the geometries. The next time the application starts, the application asks the users if he/she wants to reuse the previously used dataset, or change to another one
