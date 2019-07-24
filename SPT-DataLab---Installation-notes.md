@@ -1,7 +1,7 @@
 **This page contains instructions on how to install SPT-DataLab and will be updated as new libraries are necessary or the project structure changes.**
 
-## SPT-DataLab running instructions
-This application can only be executed on windows operative system (windows 10 recomended) and java 8 (32bit) and maven (3.5 or higher) must be installed
+## SPT-DataLab set up instructions
+This application can only be executed on windows operative system (windows 10 recomended) and both java 8 (32bit) and maven (3.5 or higher) must be installed.
 
 - **IMPORTANT**! The Maven project SPT_DataLab contains various modules, including the app module, wich contains the ui and interpolation methods to run via command line. It must be compiled with:
 mvn clean:clean resources:resources compiler:compile jar:jar install:install -DskipTest:true
