@@ -1,4 +1,6 @@
-....
+SPT Data Lab is a tool for analysis of Spatio-Temporal Data. It can perform interpolation between 2 observations of deformable objects using different interpolation algorithms. Additionally, metrics can be executed on geometries, such as area and jaccard index to check similarity between 2 geometries.
+
+These features can be used through a command line interface or using a user graphical interface. This document contains instructions for using and installing the project for command line use only. For information on how to use the application in GUI environment, please [check this page](https://github.com/most-ieeta/SPT-DataLab/wiki/SPT-DataLab---GUI-Application).
 
 ### Command line interface instructions
 SPT-DataLab can be executed without the UI, using a command line interface to perform operations such as interpolation and metrics calculation. The full range of command line options are as follows:
