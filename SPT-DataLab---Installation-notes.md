@@ -25,6 +25,16 @@ However, using this method to install the library may not install the most recen
 Finally, geomet library must also be installed using pip install geomet
 
 ### Secondo
-Secondo is available in the manufacuturers website (site...)
-You must install and make the database available in server mode. Please follow the Secondo installation specified in the wbesite.
-File... parametros...
+Secondo is available in the manufacturers [website](http://dna.fernuni-hagen.de/secondo/)
+You must install and make the database available in server mode and create a database. Please follow the Secondo installation guide to do so.
+
+Additionally, a text file must be supplied with name "secondo_config.txt" with the following information and structure:
+
+host=<secondo server host>
+port=<secondo server port number>
+database_name=<name of the database created>
+object_name=<name of the object to query, example: moving_region>
+
+Currently, it is expected that this file is located in the same directory from where the project is running:
+* If running from the .jar, this file must be in the same directory as the .jar.
+* If running using an IDE, this file must be located in "...SPT-DataLab\modules\app\"
