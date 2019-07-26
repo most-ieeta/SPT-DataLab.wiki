@@ -31,9 +31,13 @@ You must install and make the database available in server mode and create a dat
 Additionally, a text file must be supplied with name "secondo_config.txt" with the following information and structure:
 
 host=<secondo server host>
+
 port=<secondo server port number>
+
 database_name=<name of the database created>
+
 object_name=<name of the object to query, example: moving_region>
+
 
 Currently, it is expected that this file is located in the same directory from where the project is running:
 * If running from the .jar, this file must be in the same directory as the .jar.
