@@ -46,7 +46,7 @@ This will calculate 200 interpolations of the geometries. The result of all inte
 **Note:** SPTMesh requires that both geometries have the same number of points.
 ### Metrics:
 Given 2 geometries in wkt form and a similarity metric, calculates the similarity of the 2 geometries.
-_Arguments_ must be passed in the form -m <geo1> <geo2> <metric> <file to save (optional)>
+_Arguments_ must be passed in the form -m < geo1 > < geo2 > < metric > < file to save (optional) >
 
 similarity metrics:
     
