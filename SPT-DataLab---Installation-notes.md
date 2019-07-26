@@ -25,5 +25,6 @@ However, using this method to install the library may not install the most recen
 Finally, geomet library must also be installed using pip install geomet
 
 ### Secondo
-The secondo database is made available using a VM located in University of Aveiro. In order to connect to this VM and use the secondo library, a University's VPN must be configured, or the user must be inside the University's campus.
-To configure a VPN to University of Aveiro in windows 10, please follow this tutorial: https://www.ua.pt/stic/vpn_windows_10
+Secondo is available in the manufacuturers website (site...)
+You must install and make the database available in server mode. Please follow the Secondo installation specified in the wbesite.
+File... parametros...
