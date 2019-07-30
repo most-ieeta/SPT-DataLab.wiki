@@ -19,9 +19,9 @@ SPTMesh interpolation library requires a 32 bit JDK to be executed within the SP
  -  if using NetBeans, right click on the app project -> properties -> compile -> on java platform dropdown, select the path to a JDK 32 bit
 
 ### PySpatioTemporalGeom
-Python 2.7 and pip must be installed: https://www.python.org/downloads/release/python-2716/
-pyspatiotemporalgeom library must be installed using pip install pyspatiotemporalgeom (official documentation: https://pypi.org/project/pyspatiotemporalgeom/).
-However, using this method to install the library may not install the most recent version (at least, at the time of writting this document), and a manual installation must be performed. To do so, download the library (https://bitbucket.org/marmcke/pyspatiotemporalgeom/downloads/) and locate the python 2 folder on your system. Place the downloaded library inside the Lib\site-packages folder on python 2.
+[Python 2.7 and pip must be installed](https://www.python.org/downloads/release/python-2716/)
+pyspatiotemporalgeom library must be installed using pip install pyspatiotemporalgeom (official documentation [here](https://pypi.org/project/pyspatiotemporalgeom/)).
+However, using this method to install the library may not install the most recent version (at least, at the time of writting this document), and a manual installation must be performed. To do so, download the [library](https://bitbucket.org/marmcke/pyspatiotemporalgeom/downloads/) and locate the python 2 folder on your system. Place the downloaded library inside the Lib\site-packages folder on python 2.
 Finally, geomet library must also be installed using pip install geomet
 
 ### Secondo
