@@ -33,18 +33,58 @@ This method may not install the most recent version (at least, at the time of wr
 * Source code: https://bitbucket.org/marmcke/pyspatiotemporalgeom/downloads/.
 
 ### Secondo
-Secondo is available in the manufacturers [website](http://dna.fernuni-hagen.de/secondo/)
-You must install and make the database available in server mode and create a database. Please follow the Secondo installation guide to do so.
+Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installed from source, but a virtual machine can also be downloaded and used. In both cases you may needed to install the **RegionInterpolation2 algebra**.
 
-Additionally, a text file must be supplied with name "secondo_config.txt" with the following information and structure:
+1. Start the secondo server:
+* cd secondo/bin
+* ./SecondoMonitor -s
 
-host=< secondo server host >
+2. Start the java gui:
+* cd secondo/Javagui
+* ./sgui
 
-port=< secondo server port number >
+3. Execute the command: `list algebras` 
+Check if you can find **RegionInterpolation2Algebra** in the output of the command. If you cannot find it then you need to install it.
 
-database_name=< name of the database created >
+4. Install the **RegionInterpolation2Algebra**.
+* `cd /home/secondo/secondo`
+* Open the **makefile.algebras** file.
+* Add this to the file and save it:
+* `ALGEBRA_DIRS += RegionInterpolation2`
+* `ALGEBRAS     += RegionInterpolation2Algebra`
+* E.g. after:
+* `ALGEBRA_DIRS += MovingRegion`
+* `ALGEBRAS     += MovingRegionAlgebra`
 
-object_name=< name of the object to query, example: moving_region >
+* Build secondo with (stop the server first if it is running):
+** cd secondo
+** make
+
+* **Check step 2 again.**
+
+5. Connecting to Secondo via SPT Data Lab.
+Supply a configuration file with the name **secondo_config.txt** with the following information and structure:
+
+`host=<secondo_server_host>`
+
+`port=<secondo_server_port_number>`
+
+`database_name=<name_of_the_database_to_be_used>`
+
+`object_name=<name_of_the_object_to_query, example: moving_region>`
+
+Create a database on the server to be used, e.g. `create database test;`
+
+6. Using Secondo from SPT Data Lab.
+1. Start the secondo server:
+* cd secondo/bin
+* ./SecondoMonitor -s
+
+2. Start the optimiser server:
+* cd secondo/Optimizer
+* ./StartOptServer
+
+**If everything worked as expected, now you can connect to Secondo from SPT Data Lab.**
 
 
 Currently, it is expected that this file is located in the same directory from where the project is running:
