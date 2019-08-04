@@ -45,7 +45,7 @@ Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installe
 
 3. Execute the command: `list algebras` and check if you can find **RegionInterpolation2Algebra** in its output. If you cannot find it then you need to install it.
 
-4. Installing the **RegionInterpolation2Algebra**.
+###  Installing the **RegionInterpolation2Algebra**.
 * `cd /home/secondo/secondo`
 * Open the **makefile.algebras** file.
 * Add this to the file and save it:
@@ -61,9 +61,9 @@ Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installe
 
 * **Check step 2 again.**
 
-5. Connecting to Secondo via SPT Data Lab.
+### Connecting to Secondo via SPT Data Lab.
 
-A. Supply a configuration file with the name **secondo_config.txt** with the following information and structure:
+1. Supply a configuration file with the name **secondo_config.txt** with the following information and structure:
 
 `host=<secondo_server_host>`
 
@@ -73,21 +73,22 @@ A. Supply a configuration file with the name **secondo_config.txt** with the fol
 
 `object_name=<name_of_the_object_to_query, example: moving_region>`
 
-B. Create a database on the server to be used, e.g. `create database test;`
+2. Create a database on the server to be used, e.g. `create database test;`
 
-6. Using Secondo from SPT Data Lab.
+### Using Secondo from SPT Data Lab.
 
-6.1. Start the secondo server:
+1. Start the secondo server:
 * `cd secondo/bin`
 * `./SecondoMonitor -s`
 
-6.2. Start the optimiser server:
+2. Start the optimiser server:
 * `cd secondo/Optimizer`
 * `./StartOptServer`
 
 **If everything worked as expected, now you can connect to Secondo from SPT Data Lab.**
 
+**Note:**
 
-Currently, it is expected that this file is located in the same directory from where the project is running:
+Currently, it is expected that **secondo_config.txt** is located in the same directory from where the project is running:
 * If running from the .jar, this file must be in the same directory as the .jar.
 * If running using an IDE, this file must be located in "...SPT-DataLab\modules\app\"
