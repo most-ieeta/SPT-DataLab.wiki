@@ -1,25 +1,25 @@
-**This page contains instructions on how to install SPT-DataLab and will be updated as new libraries are necessary or the project structure changes.**
+**This page contains instructions on how to install SPT-DataLab and will be updated as the project naturally evolves.**
 
-## SPT-DataLab set up instructions
-This application can only be executed on windows operative system (windows 10 recomended) and both java 8 (32bit) and maven (3.5 or higher) must be installed.
+## SPT-DataLab set up instructions.
+This application can only be executed on a Windows Operative System (Windows 10 recommended) and both java 8 (32 bit) and maven (3.5 or higher) must be installed.
 
-- **IMPORTANT**! The Maven project SPT_DataLab contains various modules, including the app module, wich contains the ui and interpolation methods to run via command line. It must be compiled with:
-mvn clean:clean resources:resources compiler:compile jar:jar install:install -DskipTest:true
+- **IMPORTANT**! The Maven project SPT_DataLab contains various modules, including the app module, which contains the UI and the region interpolation methods to run via the command line. It must be compiled with:
+`mvn clean:clean resources:resources compiler:compile jar:jar install:install -DskipTest:true`
 
-After building the project, if there are still errors (such as app module not finding a dependency) try the following:
-* io module has a subproject called io-common. Directly clean and build this module, and clean and build io module, then app module
-* directly clean and build app module (to correctly generate all jars in the target folder)
+After building the project, if there are still errors (such as the app module not finding a dependency) try the following:
+* The `io module` has a sub-project called `io-common`. Directly `clean` and `build` this module, then `clean` and `build` the `io module`, and then the `app module`.
+* Directly clean and build the app module (to correctly generate all the jars in the target folder).
 
 ## Region Interpolation Methods installation and configuration.
 
 ### SPTMesh
 SPTMesh requires a 32 bit JDK to be executed within the SPT-DataLab app. To do this:
  - If running the project using the **.jar** of the project, use `<path_to_jdk_or_jre>\bin\java.exe -jar SPTDataLab.jar`, or use a 32 bit jdk as default in your OS.
- -  if using **NetBeans**, right click on the **app project -> properties -> compile -> on java platform dropdown**, select the path to a **32 bit JDK installation**.
+ -  if using **NetBeans**, right click on the **app project -> properties -> compile -> on java platform drop-down**, select the path to a **32 bit JDK installation**.
 
 **Note:**
 
-Currently, SPTMesh can only run on a Windows OS and was built with VS 2017. You must have the C++ Redistributable for Visual Studio installed. This includes the redistributables for version (**to be safe**): 2008, 2010, 2015, 2017 x86.
+Currently, SPTMesh can only run on a Windows OS and was built with VS 2017. You must have the C++ Redistributable for Visual Studio installed. This includes the redistributables for version (**to be safe**): 2008, 2010, 2015, 2017 X86.
 
 ### PySpatioTemporalGeom Library
 To install and use PySpatioTemporalGeom:
@@ -28,7 +28,7 @@ To install and use PySpatioTemporalGeom:
 2. Install PySpatioTemporalGeom with: `pip install pyspatiotemporalgeom`.
 
 **Note:**
-This method may not install the most recent version (at least, at the time of writting this document). If this is the case, a manual installation can also be performed. Download PySpatioTemporalGeom source code and locate the python 2.7 installation folder on your system. Place the source code in **Lib\site-packages** inside your python 2.7 installation folder.
+This method may not install the most recent version (at least, at the time of writing this document). If this is the case, a manual installation can also be performed. Download PySpatioTemporalGeom source code and locate the python 2.7 installation folder on your system. Place the source code in **Lib\site-packages** inside your python 2.7 installation folder.
 
 3. Install the geomet library with: `pip install geomet`
 
