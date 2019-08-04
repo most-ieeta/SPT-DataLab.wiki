@@ -22,7 +22,7 @@ SPTMesh interpolation library requires a 32 bit JDK to be executed within the SP
 To install and use PySpatioTemporalGeom:
 
 1. Install Python 2.7 and pip in your system https://www.python.org/.
-2. Install PySpatioTemporalGeom with: pip install pyspatiotemporalgeom.
+2. Install PySpatioTemporalGeom with: `pip install pyspatiotemporalgeom`.
    This method may not install the most recent version (at least, at the time of writting this document).
    A manual installation can also be performed. Download PySpatioTemporalGeom source code and locate the python 2.7 installation folder on your system. 
    Place the source code in Lib\site-packages inside your python 2.7 installation folder.
