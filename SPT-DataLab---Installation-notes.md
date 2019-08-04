@@ -19,7 +19,7 @@ SPTMesh requires a 32 bit JDK to be executed within the SPT-DataLab app. To do t
 
 **Note:**
 
-Currently, SPTMesh can only run on a Windows OS and was built with VS 2017. You must have the C++ Redistributable for Visual Studio installed. This includes: 2017, 
+Currently, SPTMesh can only run on a Windows OS and was built with VS 2017. You must have the C++ Redistributable for Visual Studio installed. This includes the redistributables for version (**to be safe**): 2008, 2010, 2015, 2017 x86.
 
 ### PySpatioTemporalGeom Library
 To install and use PySpatioTemporalGeom:
