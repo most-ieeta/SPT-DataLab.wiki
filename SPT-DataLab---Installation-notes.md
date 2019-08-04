@@ -94,4 +94,4 @@ Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installe
 
 Currently, it is expected that **secondo_config.txt** is located in the same directory from where the project is running:
 * If running from the .jar, this file must be in the same directory as the .jar.
-* If running using an IDE, this file must be located in "...SPT-DataLab\modules\app\"
+* If running using an IDE, this file must be located in **...\SPT-DataLab\modules\app\**.
