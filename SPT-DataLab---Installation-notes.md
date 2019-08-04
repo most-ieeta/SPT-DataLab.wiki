@@ -10,13 +10,16 @@ After building the project, if there are still errors (such as app module not fi
 * io module has a subproject called io-common. Directly clean and build this module, and clean and build io module, then app module
 * directly clean and build app module (to correctly generate all jars in the target folder)
 
-## Interpolation Library installation and configurations
-To use all interpolation libraries (SPTMesh, PySpationTemporal, Secondo), it is necessary to install some tools or configurations.
+## Region Interpolation Methods installation and configuration.
 
 ### SPTMesh
-SPTMesh interpolation library requires a 32 bit JDK to be executed within the SPT-DataLab app. To do this:
- - If running the project using the .jar of the project, use <path to jdk or jre>\bin\java.exe -jar SPTDataLab.jar, or use a 32 bit jdk as default in your OS.
- -  if using NetBeans, right click on the app project -> properties -> compile -> on java platform dropdown, select the path to a JDK 32 bit
+SPTMesh requires a 32 bit JDK to be executed within the SPT-DataLab app. To do this:
+ - If running the project using the **.jar** of the project, use `<path_to_jdk_or_jre>\bin\java.exe -jar SPTDataLab.jar`, or use a 32 bit jdk as default in your OS.
+ -  if using **NetBeans**, right click on the **app project -> properties -> compile -> on java platform dropdown**, select the path to a **32 bit JDK installation**.
+
+**Note:**
+
+Currently, SPTMesh can only run on a Windows OS and was built with VS 2017. You must have the C++ Redistributable for Visual Studio installed. This includes: 2017, 
 
 ### PySpatioTemporalGeom Library
 To install and use PySpatioTemporalGeom:
