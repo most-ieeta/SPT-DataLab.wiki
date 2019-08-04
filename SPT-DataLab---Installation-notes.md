@@ -29,8 +29,8 @@ This method may not install the most recent version (at least, at the time of wr
 
 3. Install the geomet library with: `pip install geomet`
 
-. Documentation: https://pypi.org/project/pyspatiotemporalgeom/.
-. Source code: https://bitbucket.org/marmcke/pyspatiotemporalgeom/downloads/.
+* Documentation: https://pypi.org/project/pyspatiotemporalgeom/.
+* Source code: https://bitbucket.org/marmcke/pyspatiotemporalgeom/downloads/.
 
 ### Secondo
 Secondo is available in the manufacturers [website](http://dna.fernuni-hagen.de/secondo/)
