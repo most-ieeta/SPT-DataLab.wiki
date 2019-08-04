@@ -43,10 +43,9 @@ Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installe
 * cd secondo/Javagui
 * ./sgui
 
-3. Execute the command: `list algebras` 
-Check if you can find **RegionInterpolation2Algebra** in the output of the command. If you cannot find it then you need to install it.
+3. Execute the command: `list algebras` and check if you can find **RegionInterpolation2Algebra** in its output. If you cannot find it then you need to install it.
 
-4. Install the **RegionInterpolation2Algebra**.
+4. Installing the **RegionInterpolation2Algebra**.
 * `cd /home/secondo/secondo`
 * Open the **makefile.algebras** file.
 * Add this to the file and save it:
