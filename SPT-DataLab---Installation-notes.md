@@ -36,12 +36,12 @@ This method may not install the most recent version (at least, at the time of wr
 Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installed from source, but a virtual machine can also be downloaded and used. In both cases you may needed to install the **RegionInterpolation2 algebra**.
 
 1. Start the secondo server:
-* cd secondo/bin
-* ./SecondoMonitor -s
+* `cd secondo/bin`
+* `./SecondoMonitor -s`
 
 2. Start the java gui:
-* cd secondo/Javagui
-* ./sgui
+* `cd secondo/Javagui`
+* `./sgui`
 
 3. Execute the command: `list algebras` and check if you can find **RegionInterpolation2Algebra** in its output. If you cannot find it then you need to install it.
 
@@ -55,14 +55,15 @@ Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installe
 * `ALGEBRA_DIRS += MovingRegion`
 * `ALGEBRAS     += MovingRegionAlgebra`
 
-* Build secondo with (stop the server first if it is running):
-** cd secondo
-** make
+* Build secondo with (**stop the server first if it is running**):
+* `cd secondo`
+* `make`
 
 * **Check step 2 again.**
 
 5. Connecting to Secondo via SPT Data Lab.
-Supply a configuration file with the name **secondo_config.txt** with the following information and structure:
+
+A. Supply a configuration file with the name **secondo_config.txt** with the following information and structure:
 
 `host=<secondo_server_host>`
 
@@ -72,16 +73,17 @@ Supply a configuration file with the name **secondo_config.txt** with the follow
 
 `object_name=<name_of_the_object_to_query, example: moving_region>`
 
-Create a database on the server to be used, e.g. `create database test;`
+B. Create a database on the server to be used, e.g. `create database test;`
 
 6. Using Secondo from SPT Data Lab.
-1. Start the secondo server:
-* cd secondo/bin
-* ./SecondoMonitor -s
 
-2. Start the optimiser server:
-* cd secondo/Optimizer
-* ./StartOptServer
+6.1. Start the secondo server:
+* `cd secondo/bin`
+* `./SecondoMonitor -s`
+
+6.2. Start the optimiser server:
+* `cd secondo/Optimizer`
+* `./StartOptServer`
 
 **If everything worked as expected, now you can connect to Secondo from SPT Data Lab.**
 
