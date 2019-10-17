@@ -1,16 +1,13 @@
 **This page contains instructions on how to install SPT-DataLab and will be updated as the project naturally evolves.**
 
 ## SPT-DataLab set up instructions.
-This application can only be executed on a Windows Operative System (Windows 10 recommended) and both java 8 (32 bit) and maven (3.5 or higher) must be installed.
+This application can only be executed on a Windows Operative System (Windows 10 recommended) and both java 8 and maven (3.5 or higher) must be installed.
 
-- **IMPORTANT**! The Maven project SPT_DataLab contains various modules, including the app module, which contains the UI and the region interpolation methods to run via the command line. It must be compiled with:
-`mvn clean:clean resources:resources compiler:compile jar:jar install:install -DskipTest:true`
-
-After building the project, if there are still errors (such as the app module not finding a dependency) try the following:
-* The `io module` has a sub-project called `io-common`. Directly `clean` and `build` this module, then `clean` and `build` the `io module`, and then the `app module`.
-* Directly clean and build the app module (to correctly generate all the jars in the target folder).
+To install the base application simply clean and build the maven project:
+`mvn clean install`
 
 ## Region Interpolation Methods installation and configuration.
+This application contains different interpolation methods from different external libraries. To use them, additional configurations must be performed. You can use the application without doing the following steps, but certain interpolations methods will be unnavailable. If you are only interested in one interpolation method, follow the steps for that specific method.
 
 ### SPTMesh
 SPTMesh requires a 32 bit JDK to be executed within the SPT-DataLab app. To do this:
