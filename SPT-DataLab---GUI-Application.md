@@ -6,7 +6,7 @@ When using the application in UI mode, the dataset provided with the moving obje
 ### Expected files in the dataset
 When starting the application, it is expected that the user provides:
 1. a directory with images (bmp, jpeg, png) containing observations of a moving object throught time
-2. a directory with files (wkt or corr) containing the coordinates for both source and target for each period of observation
+2. a directory with files (wkt) containing the coordinates for both source and target for each period of observation
 
 For every 2 images, there should be a file with pixel coordinates for the object in those 2 images (1st image is source, 2nd is target). Images must have a numeric name zero-based and zero-padded to accommodate the largest observation - 0.jpg to 9.jpg, 00.jpg to 99.jpg, 000.jpg to 999.jpg, etc.
 
