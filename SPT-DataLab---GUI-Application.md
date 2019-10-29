@@ -23,7 +23,7 @@ Example of a valid _.wkt_ file:
 
 `POLYGON((1055 999, 1073 1015, 1104 1074, 1101 1106, 1055 999))`
 
-This file states that there is a matching between points (1052 987) of the first polygon and of points (1055 999) of the second polygon for compatible interpolation methods.
+This file states that there is a matching between point `(1052 987)` of the first polygon and of point `(1055 999)` of the second polygon for compatible interpolation methods.
 
 ### Geometry File nomenclature
 For files with coordinates, the name must contain the following format: _x_y.wkt_, where x is the image of the source object, y is the next image of the set.
