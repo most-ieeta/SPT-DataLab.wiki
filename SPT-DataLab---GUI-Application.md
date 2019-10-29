@@ -12,7 +12,7 @@ For every 2 images, there should be a file with pixel coordinates for the object
 
 ### File format
 Files with pixel coordinates must have the same number of coordinates and have a correspondence between source and target geometries. The files must be either _.wkt_ or _.corr_:
-* For _.wkt_ file, the first line must contain the coordinates in wkt format of the source object, and the second line must contain the coordinates in wkt format of the source object. Example of a valid _.wkt_ file:
+* For _.wkt_ file, the first line must contain the coordinates in wkt format of the source object, and the second line must contain the coordinates in wkt format of the target object. Example of a valid _.wkt_ file:
 
 `POLYGON((1052 987, 1090 1037, 1100 1064, 1096 1095, 1052 987))`
 
