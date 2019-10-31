@@ -3,7 +3,9 @@
 ## SPT-DataLab set up instructions.
 This application can only be executed on a Windows Operative System (Windows 10 recommended) and both java 8 and maven (3.5 or higher) must be installed.
 
-To install the base application simply clean and build the maven project:
+SPT-DataLab Jar files for defined releases are available at https://github.com/most-ieeta/SPT-DataLab/releases
+
+You can also download SPT-DataLab source code and install the base application, simply by running a clean and build in the maven project:
 `mvn clean install`
 
 ## Region Interpolation Methods installation and configuration.
