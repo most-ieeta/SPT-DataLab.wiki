@@ -1,5 +1,9 @@
 **This page contains instructions on how to install SPT-DataLab and will be updated as the project naturally evolves.**
 
+To cite this work, please use:
+
+> José Duarte, Bruno Silva, José Moreira, Paulo Dias, Enrico Miranda, and Rogério L. C. Costa. 2019. **Towards a qualitative analysis of interpolation methods for deformable moving regions**. In *Proceedings of the 27th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL '19)*. ACM, New York, NY, USA, 592-595. DOI: https://doi.org/10.1145/3347146.3359368 
+
 ## SPT-DataLab set up instructions.
 This application can only be executed on a Windows Operative System (Windows 10 recommended) and both java 8 and maven (3.5 or higher) must be installed.
 
