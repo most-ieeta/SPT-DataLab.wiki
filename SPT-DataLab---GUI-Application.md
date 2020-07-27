@@ -1,5 +1,9 @@
 This page is intended for anyone who wants to use the SPT-DataLab application in GUI mode. Here it is given an overview of the functionalities this application has and some key considerations when using it.
 
+# Editing and Interpolation Menu
+
+After executing the application in ui mode (see the installation page for details), if it is the first time being used, you will be prompted do select a folder with images (in jpg, bmp, png, etc...) and then another window to select a folder with files with the coordinates of the geometries. The next time the application starts, the application asks the users if he/she wants to reuse the previously used dataset, or change to another one.
+
 ## Datasets: file types, nomenclatures and organization
 When using the application in UI mode, the dataset provided with the moving objects must respect a certain nomenclature and organization. 
 
@@ -36,9 +40,25 @@ Invalid examples:
 * 0_2.wkt: must use sequential snapshots; either 0_1.wkt or 1_2.wkt
 * 00_1.wkt: must use same name as image (zero-based, zero-padded). This should be 00_01.wkt.
 
-# Starting the Application in UI mode
-After executing the application in ui mode (see the installation page for details), if it is the first time being used, you will be prompted do select a folder with images (in jpg, bmp, png, etc...) and then another window to select a folder with files with the coordinates of the geometries. The next time the application starts, the application asks the users if he/she wants to reuse the previously used dataset, or change to another one.
+# SPT Data Workflow Menu
 
-## Geometry edition
+This menu contains several functionalities related to spatio-temporal data preprocessing and evaluation pipeline.
 
-## Interpolation
+## WKT file format
+
+The main input for several functionalities is a file containing the temporal evolution of a geometry (with a WKT extension). Such file format contains a representation per line. Each line may contain two semicolon-separated values: a timestamp representation (integer number) and the polygon WKT (well-known text) representation of the corresponding polygon, as in the following example:
+
+```
+0;POLYGON ((402 414, 404 412, 405 413, 406 413, 407 414, 408 414, 408 412, 410 410, 412 412, 402 411, 403 412, 402 413, 402 414))
+63;POLYGON ((275 164, 276 176, 234 204, 217 194, 202 201, 184 191, 157 193, 145 180, 104 186, 88 168, 64 185, 42 171, 16 174, 1 191, 1 473, 16 483, 433 174, 386 147, 362 155, 355 166, 313 160, 310 167, 275 164))
+66;POLYGON ((210 144, 202 158, 216 169, 208 178, 169 661 151, 647 165, 660 175, 435 174, 428 159, 398 156, 374 168, 330 165, 275 166, 265 170, 240 140, 210 144))
+```
+
+In most functionalities, the timestamps may be ommitted. In this case, the system would consider that the WKTs represent geometry evolution during sequential timestamps with no gaps.
+
+## Segmentation tools 
+
+## Frame extraction
+
+
+
