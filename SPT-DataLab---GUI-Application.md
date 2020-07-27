@@ -56,9 +56,31 @@ The main input for several functionalities is a file containing the temporal evo
 
 In most functionalities, the timestamps may be ommitted. In this case, the system would consider that the WKTs represent geometry evolution during sequential timestamps with no gaps.
 
-## Segmentation tools 
+## Integration with external tools 
 
-## Frame extraction
+- External segmentation tools
+  - Segment image manually: runs [segmenter](https://github.com/most-ieeta/preprocessing_extraction) over an image file. 
+  - Place geometry in image: runs [draw_wkt](https://github.com/most-ieeta/preprocessing_extraction) to place a geometry (in a WKT file) over an image. Image with the geometry is saved in a file.
+  - Create filters: runs [hsv](https://github.com/most-ieeta/preprocessing_extraction) to create a *filters file* to be used in image/video segmentation 
+  - Automatically segment image using a filter file: runs [auto_segmenter](https://github.com/most-ieeta/preprocessing_extraction) to segment an image using a *filters file*.
+  - Automatically segment video using a filter file: runs [auto_segmenter](https://github.com/most-ieeta/preprocessing_extraction) to segment a video using a *filters file*.
+  - Open video frame extraction tool: open [frame_extractor](https://github.com/most-ieeta/preprocessing_extraction).
+  - Extract frames from video (fixed size sampling): runs [frame_extractor](https://github.com/most-ieeta/preprocessing_extraction) to extract frames from a video at fixed size intervals.
+
+- External geometry simplification and matching
+  - Open matching-aware geometry simplification tool: opens [simplifier](https://github.com/most-ieeta/preprocessing_extraction).
+  - Run matching-aware geometry simplification for a pair of geometries: runs [simplifier](https://github.com/most-ieeta/preprocessing_extraction) to simplify geometries considering they would be matched.
+  - Simplify a set of geometries using Matching-Aware Simplification: runs [simplifier](https://github.com/most-ieeta/preprocessing_extraction) to simplify a set of geometries in a WKT file.
+  - Open matching-aware geometry simplification tool: runs [calc_and_write_sptdatalab.m](https://github.com/most-ieeta/geometry_matching). 
+
+
+
+## Internal tools
+- Simplify a set of geometries using Douglas-Peucker distance-based strategy: simplify a set of geometries (in a WKT file) using Douglas-Peucker method
+- Simplify a set of geometries using Visvalingam-Whyatt area-based algorithm: simplify a set of geometries (in a WKT file) using Visvalingam-Whyatt method
+- Similarity and distance metrics: compute similarity and distance metrics between real observations (in a WKT file with timestamps and geometry representations) and geometries created using interpolation methods (also in a WKT file with timestamps and geometry representations).
+- Scripts to load geometries into DBMS - discrete model - create the SQL scripts to load geometries (in a WKT file - with optional timestamps) into DBMS (PostGIS syntax). User must inform the table name and the series name to be used.
+- Scripts to load geometries into DBMS - discrete model - create the SQL scripts to load geometries (in a WKT file - with optional timestamps) into DBMS.
 
 
 
