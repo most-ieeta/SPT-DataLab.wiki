@@ -67,20 +67,31 @@ In most functionalities, the timestamps may be ommitted. In this case, the syste
   - Open video frame extraction tool: open [frame_extractor](https://github.com/most-ieeta/preprocessing_extraction).
   - Extract frames from video (fixed size sampling): runs [frame_extractor](https://github.com/most-ieeta/preprocessing_extraction) to extract frames from a video at fixed size intervals.
 
-- External geometry simplification and matching
+- External geometry simplification and matching tools
   - Open matching-aware geometry simplification tool: opens [simplifier](https://github.com/most-ieeta/preprocessing_extraction).
   - Run matching-aware geometry simplification for a pair of geometries: runs [simplifier](https://github.com/most-ieeta/preprocessing_extraction) to simplify geometries considering they would be matched.
   - Simplify a set of geometries using Matching-Aware Simplification: runs [simplifier](https://github.com/most-ieeta/preprocessing_extraction) to simplify a set of geometries in a WKT file.
   - Open matching-aware geometry simplification tool: runs [calc_and_write_sptdatalab.m](https://github.com/most-ieeta/geometry_matching). 
 
 
-
 ## Internal tools
 - Simplify a set of geometries using Douglas-Peucker distance-based strategy: simplify a set of geometries (in a WKT file) using Douglas-Peucker method
 - Simplify a set of geometries using Visvalingam-Whyatt area-based algorithm: simplify a set of geometries (in a WKT file) using Visvalingam-Whyatt method
 - Similarity and distance metrics: compute similarity and distance metrics between real observations (in a WKT file with timestamps and geometry representations) and geometries created using interpolation methods (also in a WKT file with timestamps and geometry representations).
-- Scripts to load geometries into DBMS - discrete model - create the SQL scripts to load geometries (in a WKT file - with optional timestamps) into DBMS (PostGIS syntax). User must inform the table name and the series name to be used.
-- Scripts to load geometries into DBMS - discrete model - create the SQL scripts to load geometries (in a WKT file - with optional timestamps) into DBMS.
+- Scripts to load geometries into DBMS - discrete model: create the SQL scripts to load geometries (in a WKT file - with optional timestamps) into DBMS (PostGIS syntax). User must inform the table name and the series name to be used.
+- Scripts to load geometries into DBMS - discrete model: create the SQL scripts to load geometries (in a WKT file - with optional timestamps) into DBMS.
+- Select key (distance-based) observations: use the distance-based <sup>1</sup> observation selection over a set of geometries (WKT file). The output is a WKT file with selected geometries.
+- Identify distance-based intervals: use the distance-based <sup>1</sup> observation selection over a set of geometries (WKT file) and generate a file with identified intervals (timestamp idenfitied)
+- Select observations at fixed intervals: use uniform sampling to select geometries in a WKT file (output is a WKT file).
+
+ 
+
+
+
+<sup>1</sup>Distance-based observation selection was proposed in:
+
+> Rogério Luís C. Costa, Enrico Miranda, Paulo Dias and José Moreira. 2020 **Sampling strategies to create moving regions from real world observations**. In *Proceedings of the 35th ACM/SIGAPP Symposium On Applied Computing (ACM SAC 2020)*. pp. 609-616. DOI: https://doi.org/10.1145/3341105.3374019. 
+
 
 
 
