@@ -98,3 +98,11 @@ Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installe
 Currently, it is expected that **secondo_config.txt** is located in the same directory from where the project is running:
 * If running from the .jar, this file must be in the same directory as the .jar.
 * If running using an IDE, this file must be located in the root directory of the project.
+
+## Integration with external tools for the preprocessing pipeline.
+
+In its second version, SPT Data Lab integrates a set of external tools for segmentation and geometry matching, as described [here](https://github.com/most-ieeta/SPT-DataLab/wiki/SPT-DataLab---GUI-Application#integration-with-external-tools). 
+
+The source and binaries of the segmentation tools (e.g. segmenter, auto_segmenter, hsv, frame_extractor, auto_segmenter, draw_wkt and simplifier) are available in the [preprocessing_extraction repository](https://github.com/most-ieeta/preprocessing_extraction). To run such tools from SPT Data Lab, you have to install them as in described in their repository. Then, create a file named *default_directory.txt* in the same path of SPT Data Lab jar file. In the *default_directory.txt* you must add the full path to the folder that stores the binaries of the segmentation tools.
+
+The code of geometry matching algorithm is available in the [geometry_matching repository](https://github.com/most-ieeta/geometry_matching). You should create a subfolder named *aco* of the default folder you included in the *default_directory.txt* file. Then all the files of the *spt datalab version* of the geometry_matching repository on such *aco* folder. Also, as the integration is through MATLAB engine, you must have the *MATLAB Engine API for Java* installed.
