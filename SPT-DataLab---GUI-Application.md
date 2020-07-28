@@ -76,17 +76,17 @@ In most functionalities, the timestamps may be ommitted. In this case, the syste
 
 ## Internal tools
 - Simplify a set of geometries using Douglas-Peucker distance-based strategy: simplify a set of geometries (in a WKT file) using Douglas-Peucker method
-- Simplify a set of geometries using Visvalingam-Whyatt area-based algorithm: simplify a set of geometries (in a WKT file) using Visvalingam-Whyatt method
-- Similarity and distance metrics: compute similarity and distance metrics between real observations (in a WKT file with timestamps and geometry representations) and geometries created using interpolation methods (also in a WKT file with timestamps and geometry representations).
+- Simplify a set of geometries using Visvalingam-Whyatt area-based algorithm: simplify a set of geometries (in a WKT file) using Visvalingam-Whyatt method.
 - Scripts to load geometries into DBMS - discrete model: create the SQL scripts to load geometries (in a WKT file - with optional timestamps) into DBMS (object constructor uses PostGIS's syntax). User must inform the table name and the series name to be used.
 - Scripts to load geometries into DBMS - continuous model: create the SQL scripts to load geometries (in a WKT file - with optional timestamps) into a spatio-temporal DBMS. Object constructors use the moving region syntax<sup>2</sup>. 
 - Select key (distance-based) observations: use the distance-based <sup>1</sup> observation selection over a set of geometries (WKT file). The output is a WKT file with selected geometries.
 - Identify distance-based intervals: use the distance-based <sup>1</sup> observation selection over a set of geometries (WKT file) and generate a file with identified intervals (timestamp idenfitied)
 - Select observations at fixed intervals: use uniform sampling to select geometries in a WKT file (output is a WKT file).
 - Evaluate interpolation algorithms over selected geometries - PySpatioTemporalGeom / Secondo interpolation: user should provide two WKT files. The first one contains all the observations while the second contains only selected observations. SPT DataLab runs the selected interpolation strategy (i.e. PySpatioTemporalGeom or Secondo interpolation) between the observations of the second file and compares the results with the original ones (in the first file). Interpolation results and several distance and similarity metrics are saved in output files.
- 
- 
-
+- Try to make geometries valid: given a WKT containing a set of geometries, applies simplification and small point offsets to create valid polygons. There is no guarantee that all invalid geometries can be transformed into valid ones. 
+- Create statistics for geometries file: creation of statistics for a set of geometries in a WKT file (e.g. number of geometries, avg/max/min area, ...).
+- Filter geometries based on their area: remove geometries from a WKT file based on critera related to their area.
+- Similarity and distance metrics: compute similarity and distance metrics between real observations (in a WKT file with timestamps and geometry representations) and geometries created using interpolation methods (also in a WKT file with timestamps and geometry representations).
 
 
 <sup>1</sup>Distance-based observation selection was proposed in:
