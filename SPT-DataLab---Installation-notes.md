@@ -13,7 +13,7 @@ You can also download SPT-DataLab source code and install the base application, 
 `mvn clean install`
 
 ## Region Interpolation Methods installation and configuration.
-This application contains different interpolation methods from different external libraries. To use them, additional configurations must be performed. You can use the application without doing the following steps, but certain interpolations methods will be unnavailable. If you are only interested in one interpolation method, follow the steps for that specific method.
+This application contains different interpolation methods from different external libraries. To use them, additional configurations must be performed. You can use the application without doing the following steps, but certain interpolations methods will be unavailable. If you are only interested in one interpolation method, follow the steps for that specific method.
 
 ### SPTMesh
 SPTMesh requires a 32 bit JDK to be executed within the SPT-DataLab app. To do this:
@@ -23,6 +23,8 @@ SPTMesh requires a 32 bit JDK to be executed within the SPT-DataLab app. To do t
 **Note:**
 
 Currently, SPTMesh can only run on a Windows OS and was built with VS 2017. You must have the C++ Redistributable for Visual Studio installed. This includes the redistributables for version (**to be safe**): 2008, 2010, 2015, 2017 X86.
+You must place the contents of directory "SPTDataLab_libraries" on the SPTDataLab Project directory on the following directory of the 32-bit jdk: 
+<path to jdk>\lib.
 
 ### PySpatioTemporalGeom Library
 To install and use PySpatioTemporalGeom:
@@ -39,7 +41,7 @@ This method may not install the most recent version (at least, at the time of wr
 * Source code: https://bitbucket.org/marmcke/pyspatiotemporalgeom/downloads/.
 
 ### Secondo
-Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installed from source, but a virtual machine can also be downloaded and used. In both cases you may needed to install the **RegionInterpolation2 algebra**.
+Secondo is available at http://dna.fernuni-hagen.de/secondo/. It can be installed from source, but a virtual machine can also be downloaded and used. In both cases, you may need to install the **RegionInterpolation2 algebra**.
 
 1. Start the secondo server:
 * `cd secondo/bin`
